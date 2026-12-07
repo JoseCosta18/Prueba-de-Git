@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Bienvenido.md",
+                "file": "Prueba de repositorio/Bienvenido.md",
                 "mode": "source",
                 "source": false
               },
@@ -191,6 +191,7 @@
   },
   "active": "abe0f55731cf0560",
   "lastOpenFiles": [
-    "Bienvenido.md"
+    "Prueba de repositorio",
+    "Prueba de repositorio/Bienvenido.md"
   ]
 }
