@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "plugin: git",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,8 +79,7 @@
               "title": "Marcadores"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -190,7 +189,7 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "6f684b940ec16947",
+  "active": "abe0f55731cf0560",
   "lastOpenFiles": [
     "Bienvenido.md"
   ]
